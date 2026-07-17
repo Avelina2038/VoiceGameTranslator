@@ -1,0 +1,12 @@
+.venv/
+.idea/
+build/
+release/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.npy
+native/**/bin/
+native/**/obj/
+native/**/publish/
