@@ -1,0 +1,5 @@
+# Optional NVIDIA acceleration for faster-whisper on Windows.
+# The application keeps a CPU fallback when these packages are unavailable.
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.24.0.43
+nvidia-cuda-runtime-cu12==12.9.79

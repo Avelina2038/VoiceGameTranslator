@@ -1,0 +1,16 @@
+PySide6
+sounddevice
+scipy
+numpy
+faster-whisper
+argostranslate
+pyperclip
+pyautogui
+keyboard
+pyinstaller
+requests
+mss
+rapidocr
+onnxruntime
+wordfreq
+PyAudioWPatch
